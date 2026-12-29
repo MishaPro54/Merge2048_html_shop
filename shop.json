@@ -1,3 +1,22 @@
 {
-  "offers": []
+  "offers": [
+    { "id": "ny2027", "title": "Новогодний подарок", "chest": "diamond", "until": "2026-12-29T23:59:59" },
+    { "id": "cubes-29dec", "title": "Пара кубиков", "cube": 2, "count": 2, "priceCoins": 1500, "priceX": 1, "until": "2026-12-29T23:59:59" },
+    { "id": "coins-29dec", "title": "Мешок монет", "coins": 10000, "x": 4, "priceGems": 30, "until": "2026-12-29T23:59:59" }
+  ],
+  "random": {
+    "hours": 3,
+    "count": 3,
+    "seed": 1,
+    "pool": [
+      { "title": "Подарок монет", "coins": 300, "x": 0.5 },
+      { "title": "Горсть гемов", "gems": 5 },
+      { "title": "Кубик дня", "cube": 3, "priceCoins": 500, "priceX": 0.5 },
+      { "title": "Тройка кубиков", "cube": 4, "count": 3, "priceGems": 10 },
+      { "title": "Монеты за гемы", "coins": 3000, "x": 1, "priceGems": 10 },
+      { "title": "Деревянный со скидкой", "chest": "wood", "priceCoins": 300, "priceX": 0.3 },
+      { "title": "Золотой со скидкой", "chest": "gold", "priceGems": 25 },
+      { "title": "Алмазный со скидкой", "chest": "diamond", "priceGems": 220 }
+    ]
+  }
 }
